@@ -22,7 +22,7 @@ const NAV = [
     items: [
       { id: 'settings', label: 'Site Settings', icon: SettingsIcon },
       { id: 'hero', label: 'Hero Slider', icon: ImageIcon },
-      { id: 'services', label: 'Service Circles', icon: Grid3x3 },
+      { id: 'services', label: 'Home Banners', icon: Grid3x3 },
       { id: 'about', label: 'About Section', icon: Info },
       { id: 'offers', label: 'Offer Banners', icon: Tag },
       { id: 'packages', label: 'Packages', icon: Package },

@@ -1,6 +1,6 @@
 const mongoose = require('mongoose');
 
-// ServicesOverview circular cards on homepage
+// ServicesOverview rectangular banners on homepage
 const serviceSchema = new mongoose.Schema(
   {
     title: { type: String, default: '' },

@@ -61,10 +61,10 @@ export const RESOURCES: Record<string, ResourceConfig> = {
     defaultItem: { theme: 'discount', size: 'small', badge: '', discount: '', title: '', subtitle: '', image: '', buttonText: 'Grab Offer', link: '/contact', order: 0, active: true },
   },
   services: {
-    endpoint: '/services', title: 'Service Circles', singular: 'Service', titleKey: 'title', imageKey: 'image',
+    endpoint: '/services', title: 'Home Banners', singular: 'Banner', titleKey: 'title', imageKey: 'image',
     fields: [
-      { name: 'title', label: 'Title' },
-      { name: 'image', label: 'Image', type: 'image' },
+      { name: 'title', label: 'Title (optional — shown on the banner)' },
+      { name: 'image', label: 'Banner Image (best size: 1280 × 720, 16:9)', type: 'image' },
       { name: 'link', label: 'Link (optional)', half: true },
       order, active,
     ],

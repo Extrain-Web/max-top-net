@@ -301,6 +301,26 @@ textarea.field { resize: vertical; min-height: 130px; }
 .hero-dots button { width: 11px; height: 11px; border-radius: 20px; border: none; background: rgba(255,255,255,0.55); transition: all 0.3s; cursor: pointer; padding: 0; }
 .hero-dots button.active { width: 30px; background: var(--primary); }
 
+/* ---------- Home banners (rectangular, 16:9) ---------- */
+.svc-section { padding: 3.5rem 0 2rem; }
+.svc-banners { --cols: 1; --gap: 1.6rem; display: flex; flex-wrap: wrap; justify-content: center; align-items: flex-start; gap: var(--gap); }
+.svc-banner-cell { width: calc((100% - (var(--cols) - 1) * var(--gap)) / var(--cols)); }
+.svc-banner { display: flex; flex-direction: column; background: #fff; border: 1px solid var(--border); border-radius: 18px; overflow: hidden; box-shadow: var(--shadow); transition: transform 0.35s ease, box-shadow 0.35s ease; }
+.svc-banner:hover { transform: translateY(-5px); box-shadow: var(--shadow-lg); }
+.svc-banner-media { position: relative; aspect-ratio: 16 / 9; overflow: hidden; background: var(--surface); }
+.svc-banner-media img { position: absolute; inset: 0; width: 100%; height: 100%; }
+.svc-banner-bg { object-fit: cover; filter: blur(40px); transform: scale(1.4); }
+.svc-banner-img { object-fit: contain; }
+.svc-banner-title { position: absolute; left: 0; right: 0; bottom: 0; color: #fff; font-size: 1.1rem; line-height: 1.35; padding: 2.6rem 18px 14px; background: linear-gradient(0deg, rgba(10,18,32,0.82), transparent); }
+@media (min-width: 641px) {
+  .svc-banners.cols-2, .svc-banners.cols-3 { --cols: 2; }
+  /* a single banner stays centered instead of stretching over the whole page */
+  .svc-banners.cols-1 .svc-banner-cell { max-width: 720px; }
+}
+@media (min-width: 993px) {
+  .svc-banners.cols-3 { --cols: 3; }
+}
+
 /* ---------- Responsive ---------- */
 @media (max-width: 1050px) {
   .nav-links { display: none; }
