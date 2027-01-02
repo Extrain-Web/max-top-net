@@ -64,7 +64,7 @@ export const RESOURCES: Record<string, ResourceConfig> = {
     endpoint: '/services', title: 'Home Banners', singular: 'Banner', titleKey: 'title', imageKey: 'image',
     fields: [
       { name: 'title', label: 'Title (optional — shown on the banner)' },
-      { name: 'image', label: 'Banner Image (best size: 1280 × 720, 16:9)', type: 'image' },
+      { name: 'image', label: 'Banner Image (best size: 1080 × 1440, portrait 3:4)', type: 'image' },
       { name: 'link', label: 'Link (optional)', half: true },
       order, active,
     ],

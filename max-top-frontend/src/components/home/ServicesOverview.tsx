@@ -15,19 +15,16 @@ export default function ServicesOverview() {
   const banners = items.filter((svc) => svc.image);
   if (!banners.length) return null;
 
-  // 1 banner -> one wide, 2 -> two per row, 3+ -> three per row (see .svc-banners)
-  const cols = Math.min(banners.length, 3);
-
   return (
     <section className="section svc-section">
       <div className="container">
-        <div className={`svc-banners cols-${cols}`}>
+        <div className="svc-banners">
           {banners.map((svc, i) => {
             const src = imgUrl(svc.image);
             const card = (
               <>
                 <div className="svc-banner-media">
-                  {/* blurred copy fills the sides when the image is not 16:9, so nothing gets cropped */}
+                  {/* blurred copy fills the sides when the image is not 3:4, so nothing gets cropped */}
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img className="svc-banner-bg" src={src} alt="" aria-hidden="true" />
                   {/* eslint-disable-next-line @next/next/no-img-element */}

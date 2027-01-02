@@ -14,8 +14,8 @@ export default function HomePage() {
     <>
       <PopupBanner />
       <HeroSlider />
-      <PaymentBanner />
       <ServicesOverview />
+      <PaymentBanner />
       <AboutSection />
       <OfferBanners />
       <PackagesSection />
